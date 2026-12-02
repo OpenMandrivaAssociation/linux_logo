@@ -1,14 +1,14 @@
 Summary:	ASCII Tux (Linux Penguin)
 Name:		linux_logo
 Version:	6.01
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		System/Configuration/Boot and Init
 Source0:	http://www.deater.net/weave/vmwprod/linux_logo/%{name}-%{version}.tar.gz
 Source1:	linux_logo.service
 Source2:	linux_logo.sysinit
 Source3:	linux_logo.sysconfig
-URL:		https://www.deater.net/weave/vmwprod/linux_logo/
+URL:		http://www.deater.net/weave/vmwprod/linux_logo/
 Patch0:		linux_logo-5.02-use-mdk-logo.patch
 Patch1:		linux_logo-5.11-moondrake-logo.patch
 Patch2:		linux_logo-5.11-openmandriva-logo.patch
